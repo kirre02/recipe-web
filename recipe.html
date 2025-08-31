@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptdetalj</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+    <h1>Läckra Recept</h1>
+    <nav class="nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Hem</a></li>
+            <li><a href="recipe.html">Recept</a></li>
+            <li><a href="#membership">Bli medlem</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+    <main class="recipe-main">
+        <section id="recipe-detail" class="recipe-detail">
+            <!-- Receptdetaljer laddas via JS -->
+        </section>
+
+        <section id="rating-section" class="rating-section">
+            <h2>Betygsätt receptet</h2>
+            <form id="rating-form">
+                <label for="username">Namn:</label>
+                <input type="text" id="username" name="username" placeholder="Ditt namn" required>
+
+                <label for="rating">Betyg (1-5):</label>
+                <input type="number" id="rating" name="rating" min="1" max="5" required>
+
+                <label for="comment">Kommentar:</label>
+                <textarea id="comment" name="comment" rows="4" placeholder="Din kommentar..." required></textarea>
+
+                <button type="submit">Skicka</button>
+            </form>
+            <div id="user-feedback" class="user-feedback"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Receptsamling</p>
+    </footer>
+
+    <script src="js/recipe.js"></script>
+</body>
+</html>

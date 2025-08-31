@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "title": "Spaghetti Carbonara",
+        "category": "Italienskt",
+        "image": "images/carbonara.jpg",
+        "ingredients": [
+            "200g spaghetti",
+            "100g pancetta",
+            "2 ägg",
+            "50g parmesan",
+            "Svartpeppar"
+        ],
+        "steps": [
+            "Koka pastan enligt anvisningarna.",
+            "Stek pancetta tills krispig.",
+            "Vispa ägg och parmesan i en skål.",
+            "Blanda pasta med pancetta och äggblandning.",
+            "Krydda med svartpeppar och servera."
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Chokladmuffins",
+        "category": "Bakning",
+        "image": "images/chokladmuffins.jpg",
+        "ingredients": [
+            "2 dl vetemjöl",
+            "1 dl kakao",
+            "2 tsk bakpulver",
+            "1 dl socker",
+            "1 ägg",
+            "1 dl mjölk"
+        ],
+        "steps": [
+            "Sätt ugnen på 200°C.",
+            "Blanda torra ingredienser i en skål.",
+            "Tillsätt ägg och mjölk och rör om.",
+            "Fyll muffinsformar till 2/3.",
+            "Grädda i 12-15 minuter."
+        ]
+    }
+]
